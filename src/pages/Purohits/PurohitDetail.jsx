@@ -1,0 +1,1 @@
+// PurohitDetail page
